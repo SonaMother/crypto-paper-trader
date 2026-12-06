@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-06T02:39:14Z",
+  "timestamp": "2026-12-06T10:55:09Z",
   "overall_status": "healthy",
   "fetched_prices": 6,
   "total_prices": 6,
   "rules_triggered": 0,
-  "portfolio_value_usd": 11.317593774,
-  "portfolio_pnl_usd": 10.317593774,
-  "portfolio_pnl_pct": 1031.7593774,
+  "portfolio_value_usd": 11.331199216,
+  "portfolio_pnl_usd": 10.331199216,
+  "portfolio_pnl_pct": 1033.1199216,
   "per_ai": [
     {
       "ai": "zAI",
@@ -26,9 +26,9 @@
       "ai": "gAi",
       "num_tokens": 2,
       "cost_basis_usd": 1.0,
-      "current_value_usd": 0.639456,
-      "pnl_usd": -0.360544,
-      "pnl_pct": -36.0544,
+      "current_value_usd": 0.653061,
+      "pnl_usd": -0.346939,
+      "pnl_pct": -34.6939,
       "tokens": [
         "lista",
         "xvs"
