@@ -10,8 +10,8 @@
       "color": "#f59e0b",
       "amount": 0.0,
       "cost_basis_usd": 0.0,
-      "last_price": 0.00281564,
-      "last_price_updated_at": "2026-12-30T21:53:50Z",
+      "last_price": 0.00297229,
+      "last_price_updated_at": "2026-12-31T02:18:06Z",
       "recommended_by": "zAI"
     },
     "cashcat": {
@@ -22,8 +22,8 @@
       "color": "#3b82f6",
       "amount": 0.0,
       "cost_basis_usd": 0.0,
-      "last_price": 0.04491564,
-      "last_price_updated_at": "2026-12-30T21:53:50Z",
+      "last_price": 0.04850939,
+      "last_price_updated_at": "2026-12-31T02:18:06Z",
       "recommended_by": "zAI"
     },
     "fox": {
@@ -34,8 +34,8 @@
       "color": "#10b981",
       "amount": 0.0,
       "cost_basis_usd": 0.0,
-      "last_price": 0.00010281,
-      "last_price_updated_at": "2026-12-30T21:53:50Z",
+      "last_price": 0.00012402,
+      "last_price_updated_at": "2026-12-31T02:18:06Z",
       "recommended_by": "zAI"
     },
     "pump": {
@@ -46,8 +46,8 @@
       "color": "#8b5cf6",
       "amount": 0.0,
       "cost_basis_usd": 0.0,
-      "last_price": 0.00343782,
-      "last_price_updated_at": "2026-12-30T21:53:50Z",
+      "last_price": 0.00364666,
+      "last_price_updated_at": "2026-12-31T02:18:06Z",
       "recommended_by": "zAI"
     },
     "lista": {
@@ -59,8 +59,8 @@
       "recommended_by": "gAi",
       "amount": 0.0,
       "cost_basis_usd": 0.0,
-      "last_price": 0.077934,
-      "last_price_updated_at": "2026-12-30T21:53:50Z"
+      "last_price": 0.079323,
+      "last_price_updated_at": "2026-12-31T02:18:06Z"
     },
     "xvs": {
       "token_id": "xvs",
@@ -71,9 +71,9 @@
       "recommended_by": "gAi",
       "amount": 0.34013605,
       "cost_basis_usd": 1.0,
-      "last_price": 2.26,
-      "last_price_updated_at": "2026-12-30T21:53:50Z"
+      "last_price": 2.32,
+      "last_price_updated_at": "2026-12-31T02:18:06Z"
     }
   },
-  "last_updated_at": "2026-12-30T21:53:50Z"
+  "last_updated_at": "2026-12-31T02:18:06Z"
 }
